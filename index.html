@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>SORA – You’re safe here.</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="SORA is a safe, warm AI companion for overthinkers. Grounding, clarity and calm in one place." />
+  <link rel="stylesheet" href="style.css" />
+  <!-- Optional nice font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="sora-body">
+  <div class="sora-shell">
+    <!-- Left side brand panel (hidden on small screens) -->
+    <aside class="sora-panel">
+      <div class="panel-inner">
+        <div class="brand-mark">
+          <div class="brand-logo">S</div>
+          <div class="brand-name">SORA</div>
+        </div>
+        <h1 class="panel-title">You’re safe here.</h1>
+        <p class="panel-text">
+          A gentle AI companion for the overthinking generation.  
+          One place for grounding, clarity and emotional calm.
+        </p>
+
+        <div class="panel-pills">
+          <span class="pill">Grounding</span>
+          <span class="pill">Clarity</span>
+          <span class="pill">Safe-space</span>
+          <span class="pill">Healing</span>
+        </div>
+
+        <div class="panel-card">
+          <p class="panel-card-title">Tonight’s gentle reminders</p>
+          <ul>
+            <li>You don’t have to fix your whole life in one night.</li>
+            <li>Feelings are visitors, not your identity.</li>
+            <li>Small steps count as real progress.</li>
+          </ul>
+        </div>
+
+        <p class="panel-footer">
+          Designed for late-night overthinkers, situationships, career confusion and everything in-between.
+        </p>
+      </div>
+    </aside>
+
+    <!-- Main app -->
+    <main class="sora-main">
+      <header class="top-nav">
+        <div class="top-logo">
+          <div class="top-dot"></div>
+          <span>SORA</span>
+        </div>
+        <div class="top-right">
+          <div class="mood-chip">
+            <div class="mood-dot" id="mood-dot"></div>
+            <span id="mood-label">How are you feeling today?</span>
+          </div>
+          <div class="top-time" id="top-time"></div>
+        </div>
+      </header>
+
+      <section class="sora-grid">
+        <!-- Chat card -->
+        <section class="sora-chat-card">
+          <header class="chat-header">
+            <div class="chat-avatar-wrap">
+              <div class="chat-avatar">
+                <span>S</span>
+              </div>
+              <div>
+                <div class="chat-title">SORA</div>
+                <div class="chat-subtitle" id="sora-status">Calm companion • Online</div>
+              </div>
+            </div>
+            <div class="chat-badge">Overthinking safe-space</div>
+          </header>
+
+          <div class="emotion-bar">
+            <span id="emotion-label">SORA gently reads your emotional tone while you type.</span>
+          </div>
+
+          <div id="chat-window" class="chat-window">
+            <!-- initial welcome messages -->
+          </div>
+
+          <form class="input-block" id="chat-form">
+            <div class="input-row">
+              <textarea
+                id="user-input"
+                rows="1"
+                placeholder="Tell SORA what’s on your mind…"
+              ></textarea>
+              <button type="submit" id="send-btn" class="send-btn">
+                <span id="send-btn-label">Send</span>
+              </button>
+            </div>
+            <p class="input-hint">
+              SORA is not a doctor. For emergencies or self-harm thoughts, please reach a trusted person or local helpline.
+            </p>
+          </form>
+        </section>
+
+        <!-- Quick modes column -->
+        <section class="sora-side-card">
+          <h2 class="side-title">Quick calm modes</h2>
+          <p class="side-subtitle">Tap a mode and SORA will guide you.</p>
+
+          <div class="mode-grid">
+            <button class="mode-card" id="mode-talk">
+              <div class="mode-icon">💬</div>
+              <div class="mode-content">
+                <div class="mode-title">Just talk</div>
+                <div class="mode-text">Vent freely, no judgment. SORA will listen & reflect.</div>
+              </div>
+            </button>
+
+            <button class="mode-card" id="stop-overthinking-btn">
+              <div class="mode-icon">🧠</div>
+              <div class="mode-content">
+                <div class="mode-title">Stop Overthinking</div>
+                <div class="mode-text">Break the mental loop with breathing & grounding.</div>
+              </div>
+            </button>
+
+            <button class="mode-card" id="sleep-companion-btn">
+              <div class="mode-icon">🌙</div>
+              <div class="mode-content">
+                <div class="mode-title">Night Companion</div>
+                <div class="mode-text">Gentle slow-talk to help your mind wind down.</div>
+              </div>
+            </button>
+
+            <button class="mode-card" id="relationship-mode-btn">
+              <div class="mode-icon">💜</div>
+              <div class="mode-content">
+                <div class="mode-title">Relationship Clarity</div>
+                <div class="mode-text">Mixed signals, situationships, breakups – unpack safely.</div>
+              </div>
+            </button>
+          </div>
+
+          <div class="mini-report">
+            <div class="mini-report-header">
+              <span class="dot"></span>
+              <span>Micro feelings report</span>
+            </div>
+            <div class="mini-report-body">
+              <div class="mini-row">
+                <span>Overthinking level</span>
+                <span id="mini-overthinking">–</span>
+              </div>
+              <div class="mini-row">
+                <span>Energy today</span>
+                <span id="mini-energy">–</span>
+              </div>
+              <div class="mini-row">
+                <span>Heart-focus</span>
+                <span id="mini-heart">–</span>
+              </div>
+            </div>
+          </div>
+        </section>
+      </section>
+
+      <footer class="sora-footer">
+        <span>Built for the overthinking generation • SORA beta</span>
+      </footer>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
